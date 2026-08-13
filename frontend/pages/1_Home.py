@@ -1,5 +1,9 @@
 import streamlit as st
+from pathlib import Path
 from components import navbar
+
+# Define Root Path for Cloud & Local deployment
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 st.set_page_config(
     page_title="VELORA | Home",
@@ -100,17 +104,21 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 # Top Editorial Images
 col1, col2, col3 = st.columns(3, gap="large")
 
 with col1:
-    st.image("assets/hero/hero1.jpg", use_container_width=True)
+    img1_path = ROOT / "frontend" / "assets" / "hero" / "hero1.jpg"
+    st.image(str(img1_path), use_container_width=True)
 
 with col2:
-    st.image("assets/hero/hero2.jpg", use_container_width=True)
+    img2_path = ROOT / "frontend" / "assets" / "hero" / "hero2.jpg"
+    st.image(str(img2_path), use_container_width=True)
 
 with col3:
-    st.image("assets/hero/hero3.jpg", use_container_width=True)
+    img3_path = ROOT / "frontend" / "assets" / "hero" / "hero3.jpg"
+    st.image(str(img3_path), use_container_width=True)
 
 # Hero Text Section
 st.markdown("""
