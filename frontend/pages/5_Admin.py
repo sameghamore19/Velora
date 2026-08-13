@@ -15,9 +15,10 @@ navbar.navbar()
 
 # 3. Path Setup & Data Loading
 # Since the app runs from 'frontend', we go up ONE level to reach 'velora', then into 'data'
-BASE_DIR = Path(__file__).resolve().parent.parent.parent # or use the absolute path below if needed
+# 3. Path Setup & Data Loading
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 DATA_PATH = BASE_DIR / "data" / "products.csv"
-IMG_DIR = BASE_DIR / "frontend" / "assets" / "products"
+IMG_DIR = BASE_DIR / "assets" / "products"
 IMG_DIR.mkdir(parents=True, exist_ok=True)
 
 def load_data():

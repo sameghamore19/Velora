@@ -93,14 +93,10 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # 4. Folder paths
-# 4. Folder paths
-# Hardcoded absolute path to match your local Windows workspace perfectly
-ROOT = Path(r"C:\Users\Samegha\OneDrive\Desktop\velora")
+ROOT = Path(__file__).resolve().parent.parent
 
-# Assets are inside frontend
+# Assets and CSV paths
 prod_dir = ROOT / "frontend" / "assets" / "products"
-
-# CSV is inside velora/data
 csv_path = ROOT / "data" / "products.csv"
 
 @st.cache_data
