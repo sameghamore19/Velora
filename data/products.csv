@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Subcategory,Brand,Price,Original_Price,Discount,Rating,Stock,Description,Image
+1,Zara Sneakers,Footwear,Sneakers,Zara,400,499,40,4.0,96,Premium Sneakers by Zara,sneakers.jpg
+2,Zara Backpack,Bags,Backpack,Zara,169.8,283,40,4.9,48,Premium Backpack by Zara,backpack.jpg
+3,Zara Skirt,Women,Skirt,Zara,188.8,236,20,4.9,86,Premium Skirt by Zara,skirt.jpg
+4,ONLY Belt,Accessories,Belt,ONLY,156.4,184,15,4.2,52,Premium Belt by ONLY,belt.jpg
+5,Puma Shirt,Men,Shirt,Puma,211.65,249,15,4.3,35,Premium Shirt by Puma,shirt.jpg
+6,Nike Belt,Accessories,Belt,Nike,216.0,240,10,4.0,90,Premium Belt by Nike,nike_belt.jpg
+7,Biba Wallet,Accessories,Wallet,Biba,400,600,30,4.6,32,Premium Wallet by Biba,wallet.jpg
+8,H&M Dress,Women,Dress,H&M,1999,2999,10,4.7,56,Premium Dress by H&M,hm_dress.jpg
+9,ONLY Kurti,Women,Kurti,ONLY,250,300,20,4.0,82,Premium Kurti by ONLY,O_kurti.jpg
+10,Louis Philippe Belt,Accessories,Belt,Louis Philippe,800,1000,40,4.8,38,Premium Belt by Louis Philippe,LP_belt.jpg
+11,H&M Shirt,Men,Shirt,H&M,2000,2500,15,4.7,26,Premium Shirt by H&M,hm_shirt.jpg
+12,H&M Sneakers,Footwear,Sneakers,H&M,2500,3000,15,3.9,14,Premium Sneakers by H&M,hm_sneakers.jpg
+13,Nike Dress,Women,Dress,Nike,3000,5000,25,3.9,90,Premium Dress by Nike,N_dress.jpg
+14,Allen Solly Hoodie,Men,Hoodie,Allen Solly,1000,1200,15,4.5,47,Premium Hoodie by Allen Solly,as_hoodie.jpg
+15,Roadster Sneakers,Footwear,Sneakers,Roadster,165.6,184,10,4.0,16,Premium Sneakers by Roadster,RD_Sneakers.jpg
+16,Nike Running Shoes,Footwear,Running Shoes,Nike,50.4,84,40,4.1,67,Premium Running Shoes by Nike,running_shoes.jpg
+17,Louis Philippe Travel Bag,Bags,Travel Bag,Louis Philippe,176.4,252,30,4.4,47,Premium Travel Bag by Louis Philippe,travel_bag.jpg
+18,Roadster Sneakers,Footwear,Sneakers,Roadster,207.4,244,15,4.9,34,Premium Sneakers by Roadster,RD_sneakers.jpg
+19,Roadster Heels,Footwear,Heels,Roadster,149.4,166,10,4.8,67,Premium Heels by Roadster,R_heels.jpg
+20,Roadster Backpack,Bags,Backpack,Roadster,35.7,42,15,4.4,36,Premium Backpack by Roadster,R_bag.jpg
+21,ONLY Belt,Accessories,Belt,ONLY,154.4,193,20,4.1,62,Premium Belt by ONLY,belt.jpg
+22,Van Heusen Sunglasses,Accessories,Sunglasses,Van Heusen,58.4,73,20,4.6,83,Premium Sunglasses by Van Heusen,VH_glasses.jpg
+23,ONLY Wallet,Accessories,Wallet,ONLY,77.35,91,15,3.9,70,Premium Wallet by ONLY,O_wallet.jpg
+24,Allen Solly Laptop Bag,Bags,Laptop Bag,Allen Solly,37.8,42,10,4.6,22,Premium Laptop Bag by Allen Solly,laptop_bag.jpg
+25,Biba Jacket,Men,Jacket,Biba,114.0,152,25,4.9,70,Premium Jacket by Biba,jacket.jpg
+26,Van Heusen Sneakers,Footwear,Sneakers,Van Heusen,226.4,283,20,4.5,46,Premium Sneakers by Van Heusen,sneakers.jpg
+27,Puma Sneakers,Footwear,Sneakers,Puma,135.6,226,40,4.2,51,Premium Sneakers by Puma,sneakers.jpg
+28,Allen Solly Heels,Footwear,Heels,Allen Solly,182.4,228,20,3.8,59,Premium Heels by Allen Solly,heels.jpg
+29,Puma Jeans,Men,Jeans,Puma,216.0,288,25,4.2,75,Premium Jeans by Puma,jeans.jpg
+30,Roadster Shirt,Men,Shirt,Roadster,244.8,272,10,5.0,62,Premium Shirt by Roadster,shirt.jpg
+31,Van Heusen Laptop Bag,Bags,Laptop Bag,Van Heusen,125.8,148,15,4.0,93,Premium Laptop Bag by Van Heusen,laptop_bag.jpg
+32,Roadster Jeans,Men,Jeans,Roadster,85.6,107,20,4.1,44,Premium Jeans by Roadster,jeans.jpg
+33,Roadster Sunglasses,Accessories,Sunglasses,Roadster,45.9,51,10,4.7,21,Premium Sunglasses by Roadster,sunglasses.jpg
+34,Biba Wallet,Accessories,Wallet,Biba,172.8,216,20,4.5,10,Premium Wallet by Biba,wallet.jpg
+35,Puma Jeans,Men,Jeans,Puma,87.2,109,20,4.0,30,Premium Jeans by Puma,jeans.jpg
+36,Levi's T-Shirt,Men,T-Shirt,Levi's,112.5,125,10,4.2,100,Premium T-Shirt by Levi's,t-shirt.jpg
+37,Puma Sunglasses,Accessories,Sunglasses,Puma,254.15,299,15,4.3,26,Premium Sunglasses by Puma,sunglasses.jpg
+38,Louis Philippe Running Shoes,Footwear,Running Shoes,Louis Philippe,132.3,189,30,4.5,51,Premium Running Shoes by Louis Philippe,running_shoes.jpg
+39,Nike Belt,Accessories,Belt,Nike,42.4,53,20,3.8,49,Premium Belt by Nike,belt.jpg
+40,Zara Shirt,Men,Shirt,Zara,84.75,113,25,4.8,14,Premium Shirt by Zara,shirt.jpg
+41,Van Heusen Skirt,Women,Skirt,Van Heusen,29.6,37,20,4.4,10,Premium Skirt by Van Heusen,skirt.jpg
+42,Zara Backpack,Bags,Backpack,Zara,52.0,65,20,4.8,16,Premium Backpack by Zara,backpack.jpg
+43,Allen Solly Cap,Accessories,Cap,Allen Solly,52.2,87,40,4.6,84,Premium Cap by Allen Solly,cap.jpg
+44,Puma Belt,Accessories,Belt,Puma,28.8,36,20,4.7,61,Premium Belt by Puma,belt.jpg
+45,H&M Dress,Women,Dress,H&M,74.7,83,10,4.5,44,Premium Dress by H&M,dress.jpg
+46,Adidas Cap,Accessories,Cap,Adidas,161.5,190,15,3.9,92,Premium Cap by Adidas,cap.jpg
+47,Levi's Hoodie,Men,Hoodie,Levi's,201.0,268,25,4.5,80,Premium Hoodie by Levi's,hoodie.jpg
+48,ONLY Wallet,Accessories,Wallet,ONLY,71.4,102,30,3.9,71,Premium Wallet by ONLY,wallet.jpg
+49,Allen Solly Sling Bag,Bags,Sling Bag,Allen Solly,139.2,232,40,4.7,15,Premium Sling Bag by Allen Solly,sling_bag.jpg
+50,Levi's Kurti,Women,Kurti,Levi's,86.4,144,40,4.8,50,Premium Kurti by Levi's,kurti.jpg
+51,Louis Philippe Cap,Accessories,Cap,Louis Philippe,153.9,171,10,4.1,48,Premium Cap by Louis Philippe,cap.jpg
+52,ONLY Boots,Footwear,Boots,ONLY,96.0,120,20,4.7,39,Premium Boots by ONLY,boots.jpg
+53,Nike Wallet,Accessories,Wallet,Nike,115.5,154,25,4.9,54,Premium Wallet by Nike,wallet.jpg
+54,Louis Philippe Skirt,Women,Skirt,Louis Philippe,93.8,134,30,3.8,14,Premium Skirt by Louis Philippe,skirt.jpg
+55,Van Heusen Heels,Footwear,Heels,Van Heusen,50.4,84,40,4.3,11,Premium Heels by Van Heusen,heels.jpg
+56,Adidas Wallet,Accessories,Wallet,Adidas,207.9,297,30,4.0,35,Premium Wallet by Adidas,wallet.jpg
+57,Allen Solly Handbag,Bags,Handbag,Allen Solly,52.0,65,20,4.3,19,Premium Handbag by Allen Solly,handbag.jpg
+58,H&M Hoodie,Men,Hoodie,H&M,97.75,115,15,3.9,53,Premium Hoodie by H&M,hoodie.jpg
+59,H&M Running Shoes,Footwear,Running Shoes,H&M,186.2,266,30,4.2,46,Premium Running Shoes by H&M,running_shoes.jpg
+60,Nike T-Shirt,Men,T-Shirt,Nike,61.2,68,10,3.8,10,Premium T-Shirt by Nike,t-shirt.jpg
+61,Zara Skirt,Women,Skirt,Zara,79.9,94,15,4.5,40,Premium Skirt by Zara,skirt.jpg
+62,ONLY Boots,Footwear,Boots,ONLY,151.2,216,30,4.8,52,Premium Boots by ONLY,boots.jpg
+63,Biba Top,Women,Top,Biba,145.2,242,40,4.4,67,Premium Top by Biba,top.jpg
+64,ONLY Running Shoes,Footwear,Running Shoes,ONLY,137.2,196,30,4.7,29,Premium Running Shoes by ONLY,running_shoes.jpg
+65,Van Heusen Sandals,Footwear,Sandals,Van Heusen,165.2,236,30,4.0,97,Premium Sandals by Van Heusen,sandals.jpg
+66,Levi's Wallet,Accessories,Wallet,Levi's,97.75,115,15,4.6,94,Premium Wallet by Levi's,wallet.jpg
+67,Puma Jacket,Men,Jacket,Puma,47.25,63,25,4.4,53,Premium Jacket by Puma,jacket.jpg
+68,Adidas Skirt,Women,Skirt,Adidas,148.0,185,20,4.2,14,Premium Skirt by Adidas,skirt.jpg
+69,Zara Backpack,Bags,Backpack,Zara,97.2,162,40,3.9,45,Premium Backpack by Zara,backpack.jpg
+70,Levi's Wallet,Accessories,Wallet,Levi's,165.75,221,25,3.9,47,Premium Wallet by Levi's,wallet.jpg
+71,Nike Handbag,Bags,Handbag,Nike,175.7,251,30,4.7,53,Premium Handbag by Nike,handbag.jpg
+72,ONLY Sneakers,Footwear,Sneakers,ONLY,72.0,120,40,4.9,48,Premium Sneakers by ONLY,sneakers.jpg
+73,Nike Jacket,Men,Jacket,Nike,183.75,245,25,4.2,23,Premium Jacket by Nike,jacket.jpg
+74,Adidas Dress,Women,Dress,Adidas,28.7,41,30,3.9,39,Premium Dress by Adidas,dress.jpg
+75,Louis Philippe Jeans,Men,Jeans,Louis Philippe,230.4,288,20,4.4,82,Premium Jeans by Louis Philippe,jeans.jpg
+76,Puma Jeans,Women,Jeans,Puma,46.9,67,30,4.5,66,Premium Jeans by Puma,jeans.jpg
+77,Roadster Kurti,Women,Kurti,Roadster,170.4,284,40,3.9,67,Premium Kurti by Roadster,kurti.jpg
+78,Puma Shirt,Men,Shirt,Puma,55.3,79,30,3.9,57,Premium Shirt by Puma,shirt.jpg
+79,H&M Top,Women,Top,H&M,61.6,88,30,4.0,68,Premium Top by H&M,top.jpg
+80,ONLY Sunglasses,Accessories,Sunglasses,ONLY,100.3,118,15,4.7,91,Premium Sunglasses by ONLY,sunglasses.jpg
+81,Allen Solly T-Shirt,Men,T-Shirt,Allen Solly,55.25,65,15,4.1,15,Premium T-Shirt by Allen Solly,t-shirt.jpg
+82,Roadster Skirt,Women,Skirt,Roadster,238.4,298,20,4.4,14,Premium Skirt by Roadster,skirt.jpg
+83,Louis Philippe Running Shoes,Footwear,Running Shoes,Louis Philippe,90.95,107,15,3.9,100,Premium Running Shoes by Louis Philippe,running_shoes.jpg
+84,ONLY Laptop Bag,Bags,Laptop Bag,ONLY,151.8,253,40,4.6,49,Premium Laptop Bag by ONLY,laptop_bag.jpg
+85,Louis Philippe Jeans,Men,Jeans,Louis Philippe,23.25,31,25,4.9,98,Premium Jeans by Louis Philippe,jeans.jpg
+86,Adidas Travel Bag,Bags,Travel Bag,Adidas,46.2,66,30,4.0,34,Premium Travel Bag by Adidas,travel_bag.jpg
+87,Puma Backpack,Bags,Backpack,Puma,189.0,270,30,4.3,80,Premium Backpack by Puma,backpack.jpg
+88,H&M Handbag,Bags,Handbag,H&M,38.25,45,15,4.0,85,Premium Handbag by H&M,handbag.jpg
+89,Nike Laptop Bag,Bags,Laptop Bag,Nike,200.6,236,15,4.5,16,Premium Laptop Bag by Nike,laptop_bag.jpg
+90,Adidas Sneakers,Footwear,Sneakers,Adidas,139.3,199,30,4.2,29,Premium Sneakers by Adidas,sneakers.jpg
+91,Zara Jeans,Women,Jeans,Zara,39.9,57,30,4.5,90,Premium Jeans by Zara,jeans.jpg
+92,H&M Cap,Accessories,Cap,H&M,187.2,208,10,4.6,87,Premium Cap by H&M,cap.jpg
+93,Adidas Travel Bag,Bags,Travel Bag,Adidas,156.0,208,25,3.9,72,Premium Travel Bag by Adidas,travel_bag.jpg
+94,Adidas Hoodie,Men,Hoodie,Adidas,137.7,162,15,4.9,37,Premium Hoodie by Adidas,hoodie.jpg
+95,ONLY Travel Bag,Bags,Travel Bag,ONLY,207.75,277,25,4.0,78,Premium Travel Bag by ONLY,travel_bag.jpg
+96,Biba Top,Women,Top,Biba,229.5,255,10,4.5,23,Premium Top by Biba,top.jpg
+97,Levi's Backpack,Bags,Backpack,Levi's,68.8,86,20,4.6,32,Premium Backpack by Levi's,backpack.jpg
+98,Nike Sling Bag,Bags,Sling Bag,Nike,63.75,85,25,4.3,83,Premium Sling Bag by Nike,sling_bag.jpg
+99,Puma Wallet,Accessories,Wallet,Puma,161.6,202,20,5.0,45,Premium Wallet by Puma,wallet.jpg
+100,Levi's Jacket,Men,Jacket,Levi's,175.95,207,15,4.9,22,Premium Jacket by Levi's,jacket.jpg
+101,Zara Travel Bag,Bags,Travel Bag,Zara,73.5,105,30,4.0,17,Premium Travel Bag by Zara,travel_bag.jpg
+102,Van Heusen Skirt,Women,Skirt,Van Heusen,159.0,265,40,4.2,30,Premium Skirt by Van Heusen,skirt.jpg
+103,Louis Philippe Sunglasses,Accessories,Sunglasses,Louis Philippe,22.2,37,40,4.1,47,Premium Sunglasses by Louis Philippe,sunglasses.jpg
+104,Zara Shirt,Men,Shirt,Zara,219.3,258,15,5.0,58,Premium Shirt by Zara,shirt.jpg
+105,Allen Solly Travel Bag,Bags,Travel Bag,Allen Solly,110.6,158,30,4.3,51,Premium Travel Bag by Allen Solly,travel_bag.jpg
+106,Louis Philippe Sandals,Footwear,Sandals,Louis Philippe,119.2,149,20,4.5,28,Premium Sandals by Louis Philippe,sandals.jpg
+107,Levi's T-Shirt,Men,T-Shirt,Levi's,170.85,201,15,4.2,90,Premium T-Shirt by Levi's,t-shirt.jpg
+108,ONLY Kurti,Women,Kurti,ONLY,92.4,132,30,4.2,30,Premium Kurti by ONLY,kurti.jpg
+109,Biba Backpack,Bags,Backpack,Biba,160.2,267,40,4.1,58,Premium Backpack by Biba,backpack.jpg
+110,Biba Running Shoes,Footwear,Running Shoes,Biba,91.2,114,20,4.9,50,Premium Running Shoes by Biba,running_shoes.jpg
+111,Roadster Laptop Bag,Bags,Laptop Bag,Roadster,216.8,271,20,4.6,72,Premium Laptop Bag by Roadster,laptop_bag.jpg
+112,Van Heusen Handbag,Bags,Handbag,Van Heusen,127.5,150,15,4.9,22,Premium Handbag by Van Heusen,handbag.jpg
+113,Adidas Backpack,Bags,Backpack,Adidas,174.4,218,20,4.4,99,Premium Backpack by Adidas,backpack.jpg
+114,Nike T-Shirt,Men,T-Shirt,Nike,93.6,156,40,4.6,100,Premium T-Shirt by Nike,t-shirt.jpg
+115,Van Heusen Belt,Accessories,Belt,Van Heusen,58.5,78,25,4.8,81,Premium Belt by Van Heusen,belt.jpg
+116,Roadster Boots,Footwear,Boots,Roadster,179.9,257,30,4.9,73,Premium Boots by Roadster,boots.jpg
+117,Louis Philippe Jacket,Men,Jacket,Louis Philippe,90.0,120,25,5.0,91,Premium Jacket by Louis Philippe,jacket.jpg
+118,Zara Travel Bag,Bags,Travel Bag,Zara,80.8,101,20,4.7,92,Premium Travel Bag by Zara,travel_bag.jpg
+119,Biba Handbag,Bags,Handbag,Biba,54.6,91,40,4.0,15,Premium Handbag by Biba,handbag.jpg
+120,ONLY Dress,Women,Dress,ONLY,102.2,146,30,4.8,11,Premium Dress by ONLY,dress.jpg
+121,H&M Cap,Accessories,Cap,H&M,63.0,84,25,3.9,23,Premium Cap by H&M,cap.jpg
+122,Levi's Boots,Footwear,Boots,Levi's,127.2,159,20,5.0,88,Premium Boots by Levi's,boots.jpg
+123,Biba Shirt,Men,Shirt,Biba,70.5,94,25,4.9,41,Premium Shirt by Biba,shirt.jpg
+124,Zara Jacket,Men,Jacket,Zara,68.4,76,10,4.2,19,Premium Jacket by Zara,jacket.jpg
+125,Puma Kurti,Women,Kurti,Puma,223.2,248,10,4.8,62,Premium Kurti by Puma,kurti.jpg
+126,H&M Watch,Accessories,Watch,H&M,106.8,178,40,3.8,39,Premium Watch by H&M,watch.jpg
+127,Zara Heels,Footwear,Heels,Zara,60.3,67,10,4.7,39,Premium Heels by Zara,heels.jpg
+128,Roadster Kurti,Women,Kurti,Roadster,180.0,240,25,4.7,47,Premium Kurti by Roadster,kurti.jpg
+129,Levi's Dress,Women,Dress,Levi's,167.4,186,10,4.5,85,Premium Dress by Levi's,dress.jpg
+130,Nike Backpack,Bags,Backpack,Nike,192.8,241,20,4.3,15,Premium Backpack by Nike,backpack.jpg
+131,ONLY Belt,Accessories,Belt,ONLY,57.0,76,25,4.2,49,Premium Belt by ONLY,belt.jpg
+132,ONLY Sunglasses,Accessories,Sunglasses,ONLY,193.9,277,30,4.7,49,Premium Sunglasses by ONLY,sunglasses.jpg
+133,Levi's Kurti,Women,Kurti,Levi's,85.5,95,10,4.9,38,Premium Kurti by Levi's,kurti.jpg
+134,Nike Travel Bag,Bags,Travel Bag,Nike,200.6,236,15,4.0,44,Premium Travel Bag by Nike,travel_bag.jpg
+135,Van Heusen Jeans,Men,Jeans,Van Heusen,124.8,156,20,3.9,17,Premium Jeans by Van Heusen,jeans.jpg
+136,ONLY Jeans,Women,Jeans,ONLY,159.8,188,15,4.1,46,Premium Jeans by ONLY,jeans.jpg
+137,Biba Jeans,Women,Jeans,Biba,85.85,101,15,4.4,45,Premium Jeans by Biba,jeans.jpg
+138,Adidas Backpack,Bags,Backpack,Adidas,124.1,146,15,4.5,26,Premium Backpack by Adidas,backpack.jpg
+139,H&M Heels,Footwear,Heels,H&M,78.0,104,25,4.1,70,Premium Heels by H&M,heels.jpg
+140,Adidas Running Shoes,Footwear,Running Shoes,Adidas,183.0,244,25,4.3,81,Premium Running Shoes by Adidas,running_shoes.jpg
+141,Biba Running Shoes,Footwear,Running Shoes,Biba,64.8,72,10,4.0,68,Premium Running Shoes by Biba,running_shoes.jpg
+142,ONLY Sneakers,Footwear,Sneakers,ONLY,72.9,81,10,4.7,61,Premium Sneakers by ONLY,sneakers.jpg
+143,Nike Jeans,Women,Jeans,Nike,196.2,218,10,4.0,71,Premium Jeans by Nike,jeans.jpg
+144,Roadster Sandals,Footwear,Sandals,Roadster,126.75,169,25,4.6,14,Premium Sandals by Roadster,sandals.jpg
+145,Puma Heels,Footwear,Heels,Puma,121.2,202,40,4.0,80,Premium Heels by Puma,heels.jpg
+146,Louis Philippe Backpack,Bags,Backpack,Louis Philippe,170.4,284,40,4.1,14,Premium Backpack by Louis Philippe,backpack.jpg
+147,Allen Solly Heels,Footwear,Heels,Allen Solly,217.8,242,10,4.7,47,Premium Heels by Allen Solly,heels.jpg
+148,Roadster Skirt,Women,Skirt,Roadster,131.75,155,15,4.2,68,Premium Skirt by Roadster,skirt.jpg
+149,Nike Boots,Footwear,Boots,Nike,200.2,286,30,4.8,16,Premium Boots by Nike,boots.jpg
+150,Van Heusen Top,Women,Top,Van Heusen,200.7,223,10,3.9,21,Premium Top by Van Heusen,top.jpg
+151,Allen Solly Boots,Footwear,Boots,Allen Solly,66.6,74,10,4.5,79,Premium Boots by Allen Solly,boots.jpg
+152,Levi's Jacket,Men,Jacket,Levi's,182.75,215,15,4.4,92,Premium Jacket by Levi's,jacket.jpg
+153,ONLY Hoodie,Men,Hoodie,ONLY,85.2,142,40,4.0,22,Premium Hoodie by ONLY,hoodie.jpg
+154,Adidas Jeans,Women,Jeans,Adidas,81.6,96,15,4.3,20,Premium Jeans by Adidas,jeans.jpg
+155,ONLY Jacket,Men,Jacket,ONLY,115.5,165,30,4.2,33,Premium Jacket by ONLY,jacket.jpg
+156,Levi's Sling Bag,Bags,Sling Bag,Levi's,123.75,165,25,4.4,46,Premium Sling Bag by Levi's,sling_bag.jpg
+157,ONLY Jeans,Women,Jeans,ONLY,70.0,100,30,4.2,20,Premium Jeans by ONLY,jeans.jpg
+158,ONLY Watch,Accessories,Watch,ONLY,87.0,116,25,5.0,85,Premium Watch by ONLY,watch.jpg
+159,Levi's Watch,Accessories,Watch,Levi's,81.2,116,30,3.9,11,Premium Watch by Levi's,watch.jpg
+160,Louis Philippe Heels,Footwear,Heels,Louis Philippe,125.3,179,30,4.1,83,Premium Heels by Louis Philippe,heels.jpg
+161,Allen Solly Backpack,Bags,Backpack,Allen Solly,162.0,270,40,4.0,38,Premium Backpack by Allen Solly,backpack.jpg
+162,Puma Jeans,Women,Jeans,Puma,98.0,140,30,4.1,66,Premium Jeans by Puma,jeans.jpg
+163,Van Heusen Jeans,Men,Jeans,Van Heusen,91.8,102,10,4.4,34,Premium Jeans by Van Heusen,jeans.jpg
+164,Louis Philippe Sandals,Footwear,Sandals,Louis Philippe,95.25,127,25,4.1,85,Premium Sandals by Louis Philippe,sandals.jpg
+165,Nike Handbag,Bags,Handbag,Nike,84.6,141,40,4.8,46,Premium Handbag by Nike,handbag.jpg
+166,Allen Solly Jacket,Men,Jacket,Allen Solly,134.4,224,40,4.3,41,Premium Jacket by Allen Solly,jacket.jpg
+167,Puma Jeans,Women,Jeans,Puma,67.15,79,15,4.7,66,Premium Jeans by Puma,jeans.jpg
+168,Levi's T-Shirt,Men,T-Shirt,Levi's,94.8,158,40,3.9,19,Premium T-Shirt by Levi's,t-shirt.jpg
+169,Nike Dress,Women,Dress,Nike,55.2,69,20,4.3,72,Premium Dress by Nike,dress.jpg
+170,ONLY Sandals,Footwear,Sandals,ONLY,153.0,255,40,4.0,88,Premium Sandals by ONLY,sandals.jpg
+171,Louis Philippe Cap,Accessories,Cap,Louis Philippe,243.1,286,15,4.5,19,Premium Cap by Louis Philippe,cap.jpg
+172,Nike Cap,Accessories,Cap,Nike,136.0,170,20,4.4,73,Premium Cap by Nike,cap.jpg
+173,Adidas Top,Women,Top,Adidas,31.5,42,25,4.9,56,Premium Top by Adidas,top.jpg
+174,Van Heusen Boots,Footwear,Boots,Van Heusen,102.6,171,40,4.0,41,Premium Boots by Van Heusen,boots.jpg
+175,H&M Travel Bag,Bags,Travel Bag,H&M,40.5,45,10,4.8,27,Premium Travel Bag by H&M,travel_bag.jpg
+176,Allen Solly Jacket,Men,Jacket,Allen Solly,125.4,209,40,5.0,88,Premium Jacket by Allen Solly,jacket.jpg
+177,Zara Handbag,Bags,Handbag,Zara,160.0,200,20,3.9,98,Premium Handbag by Zara,handbag.jpg
+178,Zara Top,Women,Top,Zara,101.4,169,40,5.0,82,Premium Top by Zara,top.jpg
+179,Allen Solly Wallet,Accessories,Wallet,Allen Solly,86.8,124,30,4.6,18,Premium Wallet by Allen Solly,wallet.jpg
+180,Levi's Hoodie,Men,Hoodie,Levi's,174.0,290,40,3.9,55,Premium Hoodie by Levi's,hoodie.jpg
+181,H&M Hoodie,Men,Hoodie,H&M,201.6,252,20,4.6,28,Premium Hoodie by H&M,hoodie.jpg
+182,Van Heusen Jeans,Women,Jeans,Van Heusen,117.0,130,10,4.8,51,Premium Jeans by Van Heusen,jeans.jpg
+183,Biba Sling Bag,Bags,Sling Bag,Biba,42.6,71,40,4.2,55,Premium Sling Bag by Biba,sling_bag.jpg
+184,Nike Jeans,Men,Jeans,Nike,112.7,161,30,4.7,35,Premium Jeans by Nike,jeans.jpg
+185,ONLY Sneakers,Footwear,Sneakers,ONLY,140.7,201,30,4.0,64,Premium Sneakers by ONLY,sneakers.jpg
+186,ONLY Backpack,Bags,Backpack,ONLY,116.2,166,30,3.9,98,Premium Backpack by ONLY,backpack.jpg
+187,Biba Dress,Women,Dress,Biba,35.0,50,30,4.8,44,Premium Dress by Biba,dress.jpg
+188,Zara T-Shirt,Men,T-Shirt,Zara,159.75,213,25,4.4,73,Premium T-Shirt by Zara,t-shirt.jpg
+189,H&M Jacket,Men,Jacket,H&M,164.9,194,15,3.9,39,Premium Jacket by H&M,jacket.jpg
+190,Biba Wallet,Accessories,Wallet,Biba,248.4,276,10,4.5,92,Premium Wallet by Biba,wallet.jpg
+191,Louis Philippe Backpack,Bags,Backpack,Louis Philippe,201.6,288,30,4.8,89,Premium Backpack by Louis Philippe,backpack.jpg
+192,Roadster Handbag,Bags,Handbag,Roadster,209.3,299,30,4.2,23,Premium Handbag by Roadster,handbag.jpg
+193,Biba Wallet,Accessories,Wallet,Biba,248.2,292,15,4.8,73,Premium Wallet by Biba,wallet.jpg
+194,Zara Hoodie,Men,Hoodie,Zara,89.1,99,10,4.2,18,Premium Hoodie by Zara,hoodie.jpg
+195,ONLY Sneakers,Footwear,Sneakers,ONLY,137.7,153,10,4.0,25,Premium Sneakers by ONLY,sneakers.jpg
+196,Zara Skirt,Women,Skirt,Zara,112.8,188,40,4.6,67,Premium Skirt by Zara,skirt.jpg
+197,Puma Sunglasses,Accessories,Sunglasses,Puma,64.8,108,40,3.9,59,Premium Sunglasses by Puma,sunglasses.jpg
+198,Puma Hoodie,Men,Hoodie,Puma,64.4,92,30,4.4,30,Premium Hoodie by Puma,hoodie.jpg
+199,Roadster Heels,Footwear,Heels,Roadster,132.3,147,10,4.3,15,Premium Heels by Roadster,heels.jpg
+200,Allen Solly Shirt,Men,Shirt,Allen Solly,91.2,152,40,4.4,27,Premium Shirt by Allen Solly,shirt.jpg
+201,Levi's Belt,Accessories,Belt,Levi's,180.75,241,25,4.1,80,Premium Belt by Levi's,belt.jpg
+202,Adidas Shirt,Men,Shirt,Adidas,168.6,281,40,3.9,33,Premium Shirt by Adidas,shirt.jpg
+203,ONLY Jeans,Women,Jeans,ONLY,192.0,240,20,4.4,26,Premium Jeans by ONLY,jeans.jpg
+204,Zara Sunglasses,Accessories,Sunglasses,Zara,71.25,95,25,4.8,60,Premium Sunglasses by Zara,sunglasses.jpg
+205,Zara Belt,Accessories,Belt,Zara,194.6,278,30,3.9,79,Premium Belt by Zara,belt.jpg
+206,Puma Jeans,Men,Jeans,Puma,221.25,295,25,4.3,10,Premium Jeans by Puma,jeans.jpg
+207,Louis Philippe Boots,Footwear,Boots,Louis Philippe,119.2,149,20,4.2,66,Premium Boots by Louis Philippe,boots.jpg
+208,Roadster Sandals,Footwear,Sandals,Roadster,151.5,202,25,4.0,70,Premium Sandals by Roadster,sandals.jpg
+209,H&M Jeans,Women,Jeans,H&M,240.55,283,15,4.1,22,Premium Jeans by H&M,jeans.jpg
+210,Adidas Jacket,Men,Jacket,Adidas,73.5,105,30,4.7,34,Premium Jacket by Adidas,jacket.jpg
+211,Roadster Wallet,Accessories,Wallet,Roadster,53.4,89,40,4.8,23,Premium Wallet by Roadster,wallet.jpg
+212,Levi's Sling Bag,Bags,Sling Bag,Levi's,107.2,134,20,4.6,39,Premium Sling Bag by Levi's,sling_bag.jpg
+213,Nike Dress,Women,Dress,Nike,144.8,181,20,4.1,28,Premium Dress by Nike,dress.jpg
+214,Biba Sling Bag,Bags,Sling Bag,Biba,136.85,161,15,4.0,17,Premium Sling Bag by Biba,sling_bag.jpg
+215,Biba Belt,Accessories,Belt,Biba,138.6,198,30,4.7,11,Premium Belt by Biba,belt.jpg
+216,Zara Sunglasses,Accessories,Sunglasses,Zara,95.4,159,40,4.9,73,Premium Sunglasses by Zara,sunglasses.jpg
+217,Puma Laptop Bag,Bags,Laptop Bag,Puma,148.2,247,40,5.0,20,Premium Laptop Bag by Puma,laptop_bag.jpg
+218,Van Heusen Laptop Bag,Bags,Laptop Bag,Van Heusen,156.8,196,20,3.9,19,Premium Laptop Bag by Van Heusen,laptop_bag.jpg
+219,H&M Running Shoes,Footwear,Running Shoes,H&M,25.9,37,30,4.8,46,Premium Running Shoes by H&M,running_shoes.jpg
+220,Zara Kurti,Women,Kurti,Zara,55.8,62,10,4.1,93,Premium Kurti by Zara,kurti.jpg
+221,ONLY Handbag,Bags,Handbag,ONLY,112.5,150,25,4.7,33,Premium Handbag by ONLY,handbag.jpg
+222,Nike Sneakers,Footwear,Sneakers,Nike,35.1,39,10,4.4,42,Premium Sneakers by Nike,sneakers.jpg
+223,Allen Solly Skirt,Women,Skirt,Allen Solly,216.9,241,10,4.1,85,Premium Skirt by Allen Solly,skirt.jpg
+224,Adidas Dress,Women,Dress,Adidas,61.6,88,30,3.9,42,Premium Dress by Adidas,dress.jpg
+225,Puma Kurti,Women,Kurti,Puma,148.8,186,20,4.9,21,Premium Kurti by Puma,kurti.jpg
+226,Biba Laptop Bag,Bags,Laptop Bag,Biba,122.4,144,15,4.4,27,Premium Laptop Bag by Biba,laptop_bag.jpg
+227,Puma Jacket,Men,Jacket,Puma,28.8,36,20,4.9,17,Premium Jacket by Puma,jacket.jpg
+228,Biba Travel Bag,Bags,Travel Bag,Biba,160.8,201,20,4.7,80,Premium Travel Bag by Biba,travel_bag.jpg
+229,Biba Top,Women,Top,Biba,119.2,149,20,4.6,44,Premium Top by Biba,top.jpg
+230,Levi's Laptop Bag,Bags,Laptop Bag,Levi's,172.9,247,30,4.6,61,Premium Laptop Bag by Levi's,laptop_bag.jpg
+231,Allen Solly T-Shirt,Men,T-Shirt,Allen Solly,63.0,70,10,4.3,34,Premium T-Shirt by Allen Solly,t-shirt.jpg
+232,Puma Skirt,Women,Skirt,Puma,72.8,91,20,4.5,58,Premium Skirt by Puma,skirt.jpg
+233,ONLY Dress,Women,Dress,ONLY,200.7,223,10,3.9,51,Premium Dress by ONLY,dress.jpg
+234,Adidas Dress,Women,Dress,Adidas,79.2,132,40,4.0,71,Premium Dress by Adidas,dress.jpg
+235,Nike Backpack,Bags,Backpack,Nike,129.5,185,30,4.1,46,Premium Backpack by Nike,backpack.jpg
+236,Van Heusen Kurti,Women,Kurti,Van Heusen,107.1,119,10,4.4,95,Premium Kurti by Van Heusen,kurti.jpg
+237,Allen Solly Sneakers,Footwear,Sneakers,Allen Solly,107.1,153,30,4.9,35,Premium Sneakers by Allen Solly,sneakers.jpg
+238,Roadster Sunglasses,Accessories,Sunglasses,Roadster,31.5,35,10,3.9,93,Premium Sunglasses by Roadster,sunglasses.jpg
+239,Adidas Sandals,Footwear,Sandals,Adidas,121.6,152,20,4.0,87,Premium Sandals by Adidas,sandals.jpg
+240,ONLY Watch,Accessories,Watch,ONLY,32.25,43,25,4.0,92,Premium Watch by ONLY,watch.jpg
+241,Puma Sunglasses,Accessories,Sunglasses,Puma,166.6,196,15,4.6,55,Premium Sunglasses by Puma,sunglasses.jpg
+242,Levi's Shirt,Men,Shirt,Levi's,80.5,115,30,4.9,78,Premium Shirt by Levi's,shirt.jpg
+243,Zara Jeans,Women,Jeans,Zara,126.75,169,25,4.7,88,Premium Jeans by Zara,jeans.jpg
+244,Nike Wallet,Accessories,Wallet,Nike,98.25,131,25,4.3,17,Premium Wallet by Nike,wallet.jpg
+245,Louis Philippe Jeans,Women,Jeans,Louis Philippe,117.0,156,25,4.1,59,Premium Jeans by Louis Philippe,jeans.jpg
+246,Van Heusen Wallet,Accessories,Wallet,Van Heusen,186.15,219,15,4.4,75,Premium Wallet by Van Heusen,wallet.jpg
+247,Roadster Running Shoes,Footwear,Running Shoes,Roadster,261.9,291,10,4.5,15,Premium Running Shoes by Roadster,running_shoes.jpg
+248,Puma Wallet,Accessories,Wallet,Puma,31.2,39,20,3.9,51,Premium Wallet by Puma,wallet.jpg
+249,Zara Jeans,Men,Jeans,Zara,156.8,224,30,3.8,95,Premium Jeans by Zara,jeans.jpg
+250,Adidas Backpack,Bags,Backpack,Adidas,198.0,264,25,4.4,78,Premium Backpack by Adidas,backpack.jpg
+251,Levi's Sneakers,Footwear,Sneakers,Levi's,223.2,279,20,3.9,14,Premium Sneakers by Levi's,sneakers.jpg
+252,Biba Hoodie,Men,Hoodie,Biba,139.5,155,10,4.2,27,Premium Hoodie by Biba,hoodie.jpg
+253,Adidas Backpack,Bags,Backpack,Adidas,36.55,43,15,4.7,35,Premium Backpack by Adidas,backpack.jpg
+254,Van Heusen Backpack,Bags,Backpack,Van Heusen,99.75,133,25,4.7,11,Premium Backpack by Van Heusen,backpack.jpg
+255,Biba Kurti,Women,Kurti,Biba,64.8,108,40,4.5,79,Premium Kurti by Biba,kurti.jpg
+256,H&M Kurti,Women,Kurti,H&M,145.8,243,40,4.4,62,Premium Kurti by H&M,kurti.jpg
+257,Louis Philippe Top,Women,Top,Louis Philippe,268.2,298,10,4.4,20,Premium Top by Louis Philippe,top.jpg
+258,Nike Running Shoes,Footwear,Running Shoes,Nike,130.2,217,40,4.5,11,Premium Running Shoes by Nike,running_shoes.jpg
+259,Louis Philippe Sling Bag,Bags,Sling Bag,Louis Philippe,204.0,272,25,4.5,72,Premium Sling Bag by Louis Philippe,sling_bag.jpg
+260,Biba Jacket,Men,Jacket,Biba,38.4,48,20,4.6,24,Premium Jacket by Biba,jacket.jpg
+261,Louis Philippe Travel Bag,Bags,Travel Bag,Louis Philippe,194.6,278,30,4.5,54,Premium Travel Bag by Louis Philippe,travel_bag.jpg
+262,Allen Solly Jeans,Women,Jeans,Allen Solly,88.2,126,30,4.5,61,Premium Jeans by Allen Solly,jeans.jpg
+263,Puma Watch,Accessories,Watch,Puma,61.6,77,20,4.3,64,Premium Watch by Puma,watch.jpg
+264,Puma Shirt,Men,Shirt,Puma,144.0,160,10,4.2,92,Premium Shirt by Puma,shirt.jpg
+265,H&M Laptop Bag,Bags,Laptop Bag,H&M,122.5,175,30,4.2,25,Premium Laptop Bag by H&M,laptop_bag.jpg
+266,ONLY Heels,Footwear,Heels,ONLY,161.0,230,30,4.9,62,Premium Heels by ONLY,heels.jpg
+267,Adidas Sling Bag,Bags,Sling Bag,Adidas,190.4,224,15,3.9,44,Premium Sling Bag by Adidas,sling_bag.jpg
+268,ONLY Boots,Footwear,Boots,ONLY,152.0,190,20,4.2,54,Premium Boots by ONLY,boots.jpg
+269,Levi's Jacket,Men,Jacket,Levi's,78.4,112,30,4.7,83,Premium Jacket by Levi's,jacket.jpg
+270,Louis Philippe Wallet,Accessories,Wallet,Louis Philippe,60.75,81,25,4.7,10,Premium Wallet by Louis Philippe,wallet.jpg
+271,Van Heusen Sneakers,Footwear,Sneakers,Van Heusen,40.2,67,40,4.8,88,Premium Sneakers by Van Heusen,sneakers.jpg
+272,Adidas Heels,Footwear,Heels,Adidas,105.6,176,40,4.5,67,Premium Heels by Adidas,heels.jpg
+273,Biba Sunglasses,Accessories,Sunglasses,Biba,24.6,41,40,4.0,78,Premium Sunglasses by Biba,sunglasses.jpg
+274,Van Heusen Jeans,Men,Jeans,Van Heusen,34.2,57,40,4.0,68,Premium Jeans by Van Heusen,jeans.jpg
+275,Biba Jeans,Women,Jeans,Biba,104.4,116,10,4.7,95,Premium Jeans by Biba,jeans.jpg
+276,ONLY Shirt,Men,Shirt,ONLY,31.2,52,40,4.5,99,Premium Shirt by ONLY,shirt.jpg
+277,Adidas Heels,Footwear,Heels,Adidas,171.75,229,25,4.2,39,Premium Heels by Adidas,heels.jpg
+278,Van Heusen Heels,Footwear,Heels,Van Heusen,56.0,70,20,4.6,86,Premium Heels by Van Heusen,heels.jpg
+279,Puma Hoodie,Men,Hoodie,Puma,228.65,269,15,4.6,60,Premium Hoodie by Puma,hoodie.jpg
+280,Levi's Sunglasses,Accessories,Sunglasses,Levi's,87.3,97,10,3.8,59,Premium Sunglasses by Levi's,sunglasses.jpg
+281,Roadster Handbag,Bags,Handbag,Roadster,30.8,44,30,4.2,98,Premium Handbag by Roadster,handbag.jpg
+282,Allen Solly Skirt,Women,Skirt,Allen Solly,81.0,90,10,4.7,72,Premium Skirt by Allen Solly,skirt.jpg
+283,Adidas Shirt,Men,Shirt,Adidas,105.0,140,25,4.9,10,Premium Shirt by Adidas,shirt.jpg
+284,Adidas T-Shirt,Men,T-Shirt,Adidas,151.3,178,15,3.9,94,Premium T-Shirt by Adidas,t-shirt.jpg
+285,Adidas Laptop Bag,Bags,Laptop Bag,Adidas,159.6,228,30,4.0,81,Premium Laptop Bag by Adidas,laptop_bag.jpg
+286,Zara Watch,Accessories,Watch,Zara,190.5,254,25,4.0,27,Premium Watch by Zara,watch.jpg
+287,Adidas Sneakers,Footwear,Sneakers,Adidas,125.4,209,40,4.5,90,Premium Sneakers by Adidas,sneakers.jpg
+288,Levi's Cap,Accessories,Cap,Levi's,25.8,43,40,4.4,23,Premium Cap by Levi's,cap.jpg
+289,H&M T-Shirt,Men,T-Shirt,H&M,95.4,106,10,4.3,98,Premium T-Shirt by H&M,t-shirt.jpg
+290,Adidas Boots,Footwear,Boots,Adidas,184.1,263,30,3.8,84,Premium Boots by Adidas,boots.jpg
+291,Allen Solly Running Shoes,Footwear,Running Shoes,Allen Solly,53.1,59,10,4.2,58,Premium Running Shoes by Allen Solly,running_shoes.jpg
+292,Roadster Jeans,Women,Jeans,Roadster,83.4,139,40,4.9,53,Premium Jeans by Roadster,jeans.jpg
+293,ONLY Sling Bag,Bags,Sling Bag,ONLY,45.6,57,20,4.3,89,Premium Sling Bag by ONLY,sling_bag.jpg
+294,Zara Laptop Bag,Bags,Laptop Bag,Zara,198.75,265,25,4.4,55,Premium Laptop Bag by Zara,laptop_bag.jpg
+295,Levi's Running Shoes,Footwear,Running Shoes,Levi's,133.0,190,30,4.7,31,Premium Running Shoes by Levi's,running_shoes.jpg
+296,ONLY Shirt,Men,Shirt,ONLY,149.4,249,40,4.5,51,Premium Shirt by ONLY,shirt.jpg
+297,Biba Sandals,Footwear,Sandals,Biba,158.1,186,15,3.8,87,Premium Sandals by Biba,sandals.jpg
+298,Louis Philippe Hoodie,Men,Hoodie,Louis Philippe,111.75,149,25,4.9,99,Premium Hoodie by Louis Philippe,hoodie.jpg
+299,Louis Philippe Skirt,Women,Skirt,Louis Philippe,135.15,159,15,4.7,79,Premium Skirt by Louis Philippe,skirt.jpg
+300,Adidas Wallet,Accessories,Wallet,Adidas,143.4,239,40,4.1,86,Premium Wallet by Adidas,wallet.jpg
+301,Adidas Jeans,Women,Jeans,Adidas,128.4,214,40,4.2,95,Premium Jeans by Adidas,jeans.jpg
+302,Biba Watch,Accessories,Watch,Biba,51.6,86,40,4.3,65,Premium Watch by Biba,watch.jpg
+303,Adidas Top,Women,Top,Adidas,47.4,79,40,4.1,41,Premium Top by Adidas,top.jpg
+304,Nike Top,Women,Top,Nike,112.5,150,25,4.0,75,Premium Top by Nike,top.jpg
+305,Puma Wallet,Accessories,Wallet,Puma,69.3,99,30,4.7,80,Premium Wallet by Puma,wallet.jpg
+306,H&M Boots,Footwear,Boots,H&M,57.8,68,15,4.9,52,Premium Boots by H&M,boots.jpg
+307,Puma Cap,Accessories,Cap,Puma,142.1,203,30,4.0,96,Premium Cap by Puma,cap.jpg
+308,Nike Cap,Accessories,Cap,Nike,128.25,171,25,4.6,94,Premium Cap by Nike,cap.jpg
+309,Louis Philippe Hoodie,Men,Hoodie,Louis Philippe,78.4,112,30,4.2,95,Premium Hoodie by Louis Philippe,hoodie.jpg
+310,Louis Philippe Hoodie,Men,Hoodie,Louis Philippe,179.2,224,20,4.4,23,Premium Hoodie by Louis Philippe,hoodie.jpg
+311,ONLY Handbag,Bags,Handbag,ONLY,130.05,153,15,4.8,27,Premium Handbag by ONLY,handbag.jpg
+312,Nike Sandals,Footwear,Sandals,Nike,208.5,278,25,4.0,19,Premium Sandals by Nike,sandals.jpg
+313,Levi's Wallet,Accessories,Wallet,Levi's,152.0,190,20,3.9,100,Premium Wallet by Levi's,wallet.jpg
+314,Louis Philippe Sling Bag,Bags,Sling Bag,Louis Philippe,42.0,70,40,4.7,79,Premium Sling Bag by Louis Philippe,sling_bag.jpg
+315,Puma Shirt,Men,Shirt,Puma,203.2,254,20,4.4,81,Premium Shirt by Puma,shirt.jpg
+316,Zara Top,Women,Top,Zara,207.9,297,30,4.6,34,Premium Top by Zara,top.jpg
+317,Zara Backpack,Bags,Backpack,Zara,99.6,166,40,4.1,19,Premium Backpack by Zara,backpack.jpg
+318,Louis Philippe Jeans,Men,Jeans,Louis Philippe,243.1,286,15,4.5,29,Premium Jeans by Louis Philippe,jeans.jpg
+319,Nike Top,Women,Top,Nike,156.0,208,25,4.8,54,Premium Top by Nike,top.jpg
+320,Nike Handbag,Bags,Handbag,Nike,216.75,255,15,3.9,17,Premium Handbag by Nike,handbag.jpg
+321,Allen Solly Laptop Bag,Bags,Laptop Bag,Allen Solly,147.75,197,25,4.1,69,Premium Laptop Bag by Allen Solly,laptop_bag.jpg
+322,Biba Skirt,Women,Skirt,Biba,110.4,184,40,4.7,22,Premium Skirt by Biba,skirt.jpg
+323,Allen Solly Jeans,Women,Jeans,Allen Solly,21.0,35,40,4.1,34,Premium Jeans by Allen Solly,jeans.jpg
+324,Nike Sneakers,Footwear,Sneakers,Nike,206.1,229,10,4.1,61,Premium Sneakers by Nike,sneakers.jpg
+325,Allen Solly Jeans,Men,Jeans,Allen Solly,197.25,263,25,4.1,96,Premium Jeans by Allen Solly,jeans.jpg
+326,Louis Philippe Jeans,Men,Jeans,Louis Philippe,145.6,182,20,4.8,82,Premium Jeans by Louis Philippe,jeans.jpg
+327,Allen Solly Boots,Footwear,Boots,Allen Solly,50.25,67,25,4.2,25,Premium Boots by Allen Solly,boots.jpg
+328,Roadster Boots,Footwear,Boots,Roadster,186.0,248,25,4.2,69,Premium Boots by Roadster,boots.jpg
+329,Zara Watch,Accessories,Watch,Zara,140.7,201,30,4.1,49,Premium Watch by Zara,watch.jpg
+330,Louis Philippe Shirt,Men,Shirt,Louis Philippe,228.6,254,10,4.3,37,Premium Shirt by Louis Philippe,shirt.jpg
+331,Allen Solly Handbag,Bags,Handbag,Allen Solly,37.2,62,40,4.7,50,Premium Handbag by Allen Solly,handbag.jpg
+332,Van Heusen Cap,Accessories,Cap,Van Heusen,78.0,130,40,4.5,52,Premium Cap by Van Heusen,cap.jpg
+333,Allen Solly Laptop Bag,Bags,Laptop Bag,Allen Solly,139.2,174,20,4.2,87,Premium Laptop Bag by Allen Solly,laptop_bag.jpg
+334,H&M Backpack,Bags,Backpack,H&M,127.8,213,40,3.9,67,Premium Backpack by H&M,backpack.jpg
+335,Van Heusen Shirt,Men,Shirt,Van Heusen,49.8,83,40,4.4,35,Premium Shirt by Van Heusen,shirt.jpg
+336,Louis Philippe Jeans,Men,Jeans,Louis Philippe,92.25,123,25,4.7,77,Premium Jeans by Louis Philippe,jeans.jpg
+337,Van Heusen T-Shirt,Men,T-Shirt,Van Heusen,46.8,52,10,3.9,77,Premium T-Shirt by Van Heusen,t-shirt.jpg
+338,ONLY Wallet,Accessories,Wallet,ONLY,220.15,259,15,4.7,36,Premium Wallet by ONLY,wallet.jpg
+339,ONLY Dress,Women,Dress,ONLY,70.2,78,10,4.5,95,Premium Dress by ONLY,dress.jpg
+340,Roadster Handbag,Bags,Handbag,Roadster,191.2,239,20,4.0,28,Premium Handbag by Roadster,handbag.jpg
+341,Puma Belt,Accessories,Belt,Puma,78.2,92,15,4.6,44,Premium Belt by Puma,belt.jpg
+342,Allen Solly Sunglasses,Accessories,Sunglasses,Allen Solly,269.1,299,10,4.2,33,Premium Sunglasses by Allen Solly,sunglasses.jpg
+343,Nike Sandals,Footwear,Sandals,Nike,70.7,101,30,4.2,88,Premium Sandals by Nike,sandals.jpg
+344,Levi's Jeans,Women,Jeans,Levi's,85.5,95,10,4.8,39,Premium Jeans by Levi's,jeans.jpg
+345,ONLY Laptop Bag,Bags,Laptop Bag,ONLY,195.75,261,25,4.0,33,Premium Laptop Bag by ONLY,laptop_bag.jpg
+346,Roadster Belt,Accessories,Belt,Roadster,27.3,39,30,4.1,93,Premium Belt by Roadster,belt.jpg
+347,Allen Solly Skirt,Women,Skirt,Allen Solly,178.5,255,30,4.2,82,Premium Skirt by Allen Solly,skirt.jpg
+348,Louis Philippe Sunglasses,Accessories,Sunglasses,Louis Philippe,150.3,167,10,4.6,80,Premium Sunglasses by Louis Philippe,sunglasses.jpg
+349,Puma Laptop Bag,Bags,Laptop Bag,Puma,28.8,32,10,4.2,89,Premium Laptop Bag by Puma,laptop_bag.jpg
+350,Allen Solly Wallet,Accessories,Wallet,Allen Solly,149.1,213,30,4.1,25,Premium Wallet by Allen Solly,wallet.jpg
+351,H&M Travel Bag,Bags,Travel Bag,H&M,28.5,38,25,4.1,16,Premium Travel Bag by H&M,travel_bag.jpg
+352,Zara Wallet,Accessories,Wallet,Zara,22.8,38,40,4.2,12,Premium Wallet by Zara,wallet.jpg
+353,Louis Philippe Jeans,Men,Jeans,Louis Philippe,130.9,154,15,4.1,18,Premium Jeans by Louis Philippe,jeans.jpg
+354,Roadster Top,Women,Top,Roadster,261.9,291,10,4.4,61,Premium Top by Roadster,top.jpg
+355,Levi's Running Shoes,Footwear,Running Shoes,Levi's,224.1,249,10,4.9,37,Premium Running Shoes by Levi's,running_shoes.jpg
+356,H&M Dress,Women,Dress,H&M,106.2,177,40,4.4,49,Premium Dress by H&M,dress.jpg
+357,Adidas Belt,Accessories,Belt,Adidas,145.5,194,25,4.4,56,Premium Belt by Adidas,belt.jpg
+358,Puma T-Shirt,Men,T-Shirt,Puma,95.4,159,40,4.3,68,Premium T-Shirt by Puma,t-shirt.jpg
+359,Van Heusen Hoodie,Men,Hoodie,Van Heusen,110.7,123,10,4.7,24,Premium Hoodie by Van Heusen,hoodie.jpg
+360,Allen Solly Watch,Accessories,Watch,Allen Solly,105.6,132,20,4.4,57,Premium Watch by Allen Solly,watch.jpg
+361,Adidas Hoodie,Men,Hoodie,Adidas,103.6,148,30,4.5,48,Premium Hoodie by Adidas,hoodie.jpg
+362,ONLY Sling Bag,Bags,Sling Bag,ONLY,105.0,140,25,5.0,14,Premium Sling Bag by ONLY,sling_bag.jpg
+363,Roadster Watch,Accessories,Watch,Roadster,241.4,284,15,4.0,93,Premium Watch by Roadster,watch.jpg
+364,Levi's Wallet,Accessories,Wallet,Levi's,182.75,215,15,4.9,14,Premium Wallet by Levi's,wallet.jpg
+365,H&M Jeans,Men,Jeans,H&M,47.6,68,30,4.4,78,Premium Jeans by H&M,jeans.jpg
+366,Van Heusen Hoodie,Men,Hoodie,Van Heusen,134.4,192,30,3.9,74,Premium Hoodie by Van Heusen,hoodie.jpg
+367,Roadster Sunglasses,Accessories,Sunglasses,Roadster,112.8,141,20,4.0,60,Premium Sunglasses by Roadster,sunglasses.jpg
+368,Biba Sunglasses,Accessories,Sunglasses,Biba,234.0,260,10,5.0,98,Premium Sunglasses by Biba,sunglasses.jpg
+369,Puma Jeans,Women,Jeans,Puma,90.1,106,15,4.9,43,Premium Jeans by Puma,jeans.jpg
+370,Levi's Laptop Bag,Bags,Laptop Bag,Levi's,106.5,142,25,4.1,45,Premium Laptop Bag by Levi's,laptop_bag.jpg
+371,Biba Laptop Bag,Bags,Laptop Bag,Biba,111.0,148,25,4.0,58,Premium Laptop Bag by Biba,laptop_bag.jpg
+372,Allen Solly Hoodie,Men,Hoodie,Allen Solly,208.8,261,20,4.3,16,Premium Hoodie by Allen Solly,hoodie.jpg
+373,H&M Laptop Bag,Bags,Laptop Bag,H&M,195.3,279,30,4.6,47,Premium Laptop Bag by H&M,laptop_bag.jpg
+374,Roadster Heels,Footwear,Heels,Roadster,34.8,58,40,4.2,13,Premium Heels by Roadster,heels.jpg
+375,Biba Top,Women,Top,Biba,129.6,216,40,4.0,33,Premium Top by Biba,top.jpg
+376,Louis Philippe Watch,Accessories,Watch,Louis Philippe,172.0,215,20,4.8,64,Premium Watch by Louis Philippe,watch.jpg
+377,Louis Philippe Sneakers,Footwear,Sneakers,Louis Philippe,58.1,83,30,3.9,86,Premium Sneakers by Louis Philippe,sneakers.jpg
+378,Roadster Jeans,Men,Jeans,Roadster,183.2,229,20,4.7,83,Premium Jeans by Roadster,jeans.jpg
+379,Zara Running Shoes,Footwear,Running Shoes,Zara,33.6,42,20,4.0,80,Premium Running Shoes by Zara,running_shoes.jpg
+380,Zara Sneakers,Footwear,Sneakers,Zara,162.0,216,25,4.9,90,Premium Sneakers by Zara,sneakers.jpg
+381,ONLY Dress,Women,Dress,ONLY,180.0,240,25,4.5,23,Premium Dress by ONLY,dress.jpg
+382,Puma Top,Women,Top,Puma,182.7,203,10,4.9,69,Premium Top by Puma,top.jpg
+383,ONLY Jeans,Men,Jeans,ONLY,206.4,258,20,4.3,63,Premium Jeans by ONLY,jeans.jpg
+384,Puma Watch,Accessories,Watch,Puma,115.2,128,10,4.5,36,Premium Watch by Puma,watch.jpg
+385,Roadster Skirt,Women,Skirt,Roadster,200.0,250,20,4.4,14,Premium Skirt by Roadster,skirt.jpg
+386,Van Heusen Shirt,Men,Shirt,Van Heusen,213.0,284,25,4.9,37,Premium Shirt by Van Heusen,shirt.jpg
+387,Adidas Cap,Accessories,Cap,Adidas,112.5,150,25,4.5,97,Premium Cap by Adidas,cap.jpg
+388,Louis Philippe Sling Bag,Bags,Sling Bag,Louis Philippe,100.5,134,25,4.5,21,Premium Sling Bag by Louis Philippe,sling_bag.jpg
+389,Allen Solly Backpack,Bags,Backpack,Allen Solly,41.65,49,15,4.8,42,Premium Backpack by Allen Solly,backpack.jpg
+390,Adidas Hoodie,Men,Hoodie,Adidas,156.8,196,20,4.5,48,Premium Hoodie by Adidas,hoodie.jpg
+391,Zara Kurti,Women,Kurti,Zara,221.4,246,10,3.9,32,Premium Kurti by Zara,kurti.jpg
+392,Nike Sandals,Footwear,Sandals,Nike,142.8,204,30,4.5,26,Premium Sandals by Nike,sandals.jpg
+393,Adidas Top,Women,Top,Adidas,91.8,153,40,4.1,61,Premium Top by Adidas,top.jpg
+394,Louis Philippe Sandals,Footwear,Sandals,Louis Philippe,101.5,145,30,4.8,91,Premium Sandals by Louis Philippe,sandals.jpg
+395,ONLY Sling Bag,Bags,Sling Bag,ONLY,94.2,157,40,4.9,13,Premium Sling Bag by ONLY,sling_bag.jpg
+396,Zara Wallet,Accessories,Wallet,Zara,49.0,70,30,4.7,77,Premium Wallet by Zara,wallet.jpg
+397,ONLY Kurti,Women,Kurti,ONLY,105.75,141,25,4.3,83,Premium Kurti by ONLY,kurti.jpg
+398,Roadster Laptop Bag,Bags,Laptop Bag,Roadster,75.6,84,10,4.5,71,Premium Laptop Bag by Roadster,laptop_bag.jpg
+399,Puma Dress,Women,Dress,Puma,173.6,248,30,4.7,77,Premium Dress by Puma,dress.jpg
+400,Van Heusen Shirt,Men,Shirt,Van Heusen,170.4,213,20,4.2,15,Premium Shirt by Van Heusen,shirt.jpg
+401,Roadster Handbag,Bags,Handbag,Roadster,54.0,72,25,4.3,14,Premium Handbag by Roadster,handbag.jpg
+402,Van Heusen Dress,Women,Dress,Van Heusen,54.0,72,25,4.3,82,Premium Dress by Van Heusen,dress.jpg
+403,ONLY Backpack,Bags,Backpack,ONLY,83.4,139,40,4.9,49,Premium Backpack by ONLY,backpack.jpg
+404,Puma Laptop Bag,Bags,Laptop Bag,Puma,177.0,295,40,4.4,23,Premium Laptop Bag by Puma,laptop_bag.jpg
+405,Roadster Heels,Footwear,Heels,Roadster,117.3,138,15,3.8,46,Premium Heels by Roadster,heels.jpg
+406,Nike Boots,Footwear,Boots,Nike,58.8,98,40,5.0,56,Premium Boots by Nike,boots.jpg
+407,Louis Philippe Top,Women,Top,Louis Philippe,69.0,115,40,4.8,98,Premium Top by Louis Philippe,top.jpg
+408,ONLY Jeans,Men,Jeans,ONLY,96.0,128,25,3.9,91,Premium Jeans by ONLY,jeans.jpg
+409,Allen Solly Heels,Footwear,Heels,Allen Solly,120.4,172,30,4.8,34,Premium Heels by Allen Solly,heels.jpg
+410,Nike Shirt,Men,Shirt,Nike,128.8,161,20,4.7,60,Premium Shirt by Nike,shirt.jpg
+411,H&M Skirt,Women,Skirt,H&M,66.0,110,40,4.0,38,Premium Skirt by H&M,skirt.jpg
+412,Puma Belt,Accessories,Belt,Puma,224.8,281,20,4.6,60,Premium Belt by Puma,belt.jpg
+413,Roadster Belt,Accessories,Belt,Roadster,28.5,38,25,4.8,10,Premium Belt by Roadster,belt.jpg
+414,Allen Solly Boots,Footwear,Boots,Allen Solly,115.5,154,25,4.2,40,Premium Boots by Allen Solly,boots.jpg
+415,Levi's Handbag,Bags,Handbag,Levi's,87.0,116,25,3.8,47,Premium Handbag by Levi's,handbag.jpg
+416,Van Heusen Top,Women,Top,Van Heusen,48.0,80,40,4.4,59,Premium Top by Van Heusen,top.jpg
+417,Biba Cap,Accessories,Cap,Biba,72.8,104,30,4.9,97,Premium Cap by Biba,cap.jpg
+418,Louis Philippe Sunglasses,Accessories,Sunglasses,Louis Philippe,80.0,100,20,4.9,60,Premium Sunglasses by Louis Philippe,sunglasses.jpg
+419,ONLY Handbag,Bags,Handbag,ONLY,204.3,227,10,4.4,91,Premium Handbag by ONLY,handbag.jpg
+420,Biba Heels,Footwear,Heels,Biba,111.75,149,25,4.6,71,Premium Heels by Biba,heels.jpg
+421,Levi's T-Shirt,Men,T-Shirt,Levi's,24.5,35,30,4.0,62,Premium T-Shirt by Levi's,t-shirt.jpg
+422,Allen Solly Travel Bag,Bags,Travel Bag,Allen Solly,212.8,266,20,4.2,100,Premium Travel Bag by Allen Solly,travel_bag.jpg
+423,Puma Backpack,Bags,Backpack,Puma,61.6,88,30,4.3,70,Premium Backpack by Puma,backpack.jpg
+424,H&M Kurti,Women,Kurti,H&M,126.6,211,40,4.2,69,Premium Kurti by H&M,kurti.jpg
+425,Adidas Hoodie,Men,Hoodie,Adidas,22.5,30,25,3.9,90,Premium Hoodie by Adidas,hoodie.jpg
+426,Levi's Skirt,Women,Skirt,Levi's,118.3,169,30,4.3,25,Premium Skirt by Levi's,skirt.jpg
+427,ONLY Dress,Women,Dress,ONLY,252.9,281,10,3.8,22,Premium Dress by ONLY,dress.jpg
+428,Van Heusen Kurti,Women,Kurti,Van Heusen,153.6,256,40,4.4,38,Premium Kurti by Van Heusen,kurti.jpg
+429,Adidas T-Shirt,Men,T-Shirt,Adidas,222.0,296,25,4.7,44,Premium T-Shirt by Adidas,t-shirt.jpg
+430,Biba Watch,Accessories,Watch,Biba,71.2,89,20,4.9,25,Premium Watch by Biba,watch.jpg
+431,Nike Skirt,Women,Skirt,Nike,72.6,121,40,4.6,51,Premium Skirt by Nike,skirt.jpg
+432,ONLY Jacket,Men,Jacket,ONLY,165.9,237,30,4.3,37,Premium Jacket by ONLY,jacket.jpg
+433,Adidas Handbag,Bags,Handbag,Adidas,209.6,262,20,5.0,98,Premium Handbag by Adidas,handbag.jpg
+434,ONLY Handbag,Bags,Handbag,ONLY,174.75,233,25,3.9,90,Premium Handbag by ONLY,handbag.jpg
+435,Adidas Running Shoes,Footwear,Running Shoes,Adidas,106.2,177,40,4.2,83,Premium Running Shoes by Adidas,running_shoes.jpg
+436,Biba Wallet,Accessories,Wallet,Biba,99.2,124,20,4.0,72,Premium Wallet by Biba,wallet.jpg
+437,Levi's Belt,Accessories,Belt,Levi's,168.3,198,15,4.3,53,Premium Belt by Levi's,belt.jpg
+438,Zara Laptop Bag,Bags,Laptop Bag,Zara,45.6,76,40,3.9,87,Premium Laptop Bag by Zara,laptop_bag.jpg
+439,ONLY Watch,Accessories,Watch,ONLY,173.6,217,20,4.2,86,Premium Watch by ONLY,watch.jpg
+440,Louis Philippe Jeans,Women,Jeans,Louis Philippe,172.2,287,40,4.0,49,Premium Jeans by Louis Philippe,jeans.jpg
+441,Van Heusen Sneakers,Footwear,Sneakers,Van Heusen,103.5,138,25,4.9,93,Premium Sneakers by Van Heusen,sneakers.jpg
+442,ONLY Jacket,Men,Jacket,ONLY,18.6,31,40,4.0,46,Premium Jacket by ONLY,jacket.jpg
+443,Biba Laptop Bag,Bags,Laptop Bag,Biba,170.0,200,15,5.0,28,Premium Laptop Bag by Biba,laptop_bag.jpg
+444,Biba Handbag,Bags,Handbag,Biba,80.8,101,20,4.1,46,Premium Handbag by Biba,handbag.jpg
+445,Nike Boots,Footwear,Boots,Nike,203.2,254,20,4.8,97,Premium Boots by Nike,boots.jpg
+446,Biba Dress,Women,Dress,Biba,183.2,229,20,4.5,19,Premium Dress by Biba,dress.jpg
+447,Puma Boots,Footwear,Boots,Puma,243.0,270,10,4.1,31,Premium Boots by Puma,boots.jpg
+448,ONLY Wallet,Accessories,Wallet,ONLY,243.9,271,10,4.0,58,Premium Wallet by ONLY,wallet.jpg
+449,Zara Jeans,Women,Jeans,Zara,50.4,56,10,4.7,54,Premium Jeans by Zara,jeans.jpg
+450,Adidas Hoodie,Men,Hoodie,Adidas,115.6,136,15,3.9,40,Premium Hoodie by Adidas,hoodie.jpg
+451,Allen Solly Travel Bag,Bags,Travel Bag,Allen Solly,187.85,221,15,4.4,56,Premium Travel Bag by Allen Solly,travel_bag.jpg
+452,Zara Shirt,Men,Shirt,Zara,158.9,227,30,4.8,27,Premium Shirt by Zara,shirt.jpg
+453,Nike Running Shoes,Footwear,Running Shoes,Nike,203.0,290,30,4.0,63,Premium Running Shoes by Nike,running_shoes.jpg
+454,Levi's Sandals,Footwear,Sandals,Levi's,96.9,114,15,4.2,32,Premium Sandals by Levi's,sandals.jpg
+455,Levi's Boots,Footwear,Boots,Levi's,58.65,69,15,4.8,12,Premium Boots by Levi's,boots.jpg
+456,Puma Laptop Bag,Bags,Laptop Bag,Puma,173.4,204,15,3.9,57,Premium Laptop Bag by Puma,laptop_bag.jpg
+457,Biba Handbag,Bags,Handbag,Biba,123.9,177,30,4.8,97,Premium Handbag by Biba,handbag.jpg
+458,Van Heusen T-Shirt,Men,T-Shirt,Van Heusen,216.0,270,20,3.8,67,Premium T-Shirt by Van Heusen,t-shirt.jpg
+459,Biba Skirt,Women,Skirt,Biba,135.2,169,20,5.0,83,Premium Skirt by Biba,skirt.jpg
+460,H&M Sling Bag,Bags,Sling Bag,H&M,88.2,98,10,4.0,35,Premium Sling Bag by H&M,sling_bag.jpg
+461,Puma Kurti,Women,Kurti,Puma,260.1,289,10,4.6,80,Premium Kurti by Puma,kurti.jpg
+462,ONLY Travel Bag,Bags,Travel Bag,ONLY,203.7,291,30,4.8,21,Premium Travel Bag by ONLY,travel_bag.jpg
+463,Adidas Travel Bag,Bags,Travel Bag,Adidas,135.0,150,10,3.9,28,Premium Travel Bag by Adidas,travel_bag.jpg
+464,Zara Watch,Accessories,Watch,Zara,76.0,95,20,5.0,83,Premium Watch by Zara,watch.jpg
+465,Puma Sling Bag,Bags,Sling Bag,Puma,116.8,146,20,4.4,27,Premium Sling Bag by Puma,sling_bag.jpg
+466,Zara Sling Bag,Bags,Sling Bag,Zara,183.2,229,20,4.4,39,Premium Sling Bag by Zara,sling_bag.jpg
+467,Nike Backpack,Bags,Backpack,Nike,75.6,126,40,4.6,29,Premium Backpack by Nike,backpack.jpg
+468,Levi's Kurti,Women,Kurti,Levi's,122.4,204,40,4.1,45,Premium Kurti by Levi's,kurti.jpg
+469,ONLY Wallet,Accessories,Wallet,ONLY,207.2,296,30,4.6,58,Premium Wallet by ONLY,wallet.jpg
+470,Biba Shirt,Men,Shirt,Biba,139.2,174,20,4.1,87,Premium Shirt by Biba,shirt.jpg
+471,H&M Travel Bag,Bags,Travel Bag,H&M,254.7,283,10,5.0,26,Premium Travel Bag by H&M,travel_bag.jpg
+472,Adidas Jeans,Women,Jeans,Adidas,92.4,132,30,4.3,79,Premium Jeans by Adidas,jeans.jpg
+473,Roadster Jeans,Women,Jeans,Roadster,102.75,137,25,4.3,12,Premium Jeans by Roadster,jeans.jpg
+474,Allen Solly Watch,Accessories,Watch,Allen Solly,87.3,97,10,3.9,32,Premium Watch by Allen Solly,watch.jpg
+475,Levi's Sling Bag,Bags,Sling Bag,Levi's,152.4,254,40,4.6,66,Premium Sling Bag by Levi's,sling_bag.jpg
+476,Van Heusen Jeans,Men,Jeans,Van Heusen,132.0,220,40,4.7,95,Premium Jeans by Van Heusen,jeans.jpg
+477,Zara T-Shirt,Men,T-Shirt,Zara,104.25,139,25,3.8,89,Premium T-Shirt by Zara,t-shirt.jpg
+478,Allen Solly Shirt,Men,Shirt,Allen Solly,34.0,40,15,4.2,65,Premium Shirt by Allen Solly,shirt.jpg
+479,Adidas Backpack,Bags,Backpack,Adidas,77.4,129,40,4.3,70,Premium Backpack by Adidas,backpack.jpg
+480,Van Heusen Jeans,Men,Jeans,Van Heusen,137.4,229,40,4.5,92,Premium Jeans by Van Heusen,jeans.jpg
+481,Levi's Sneakers,Footwear,Sneakers,Levi's,224.8,281,20,3.9,68,Premium Sneakers by Levi's,sneakers.jpg
+482,Roadster Heels,Footwear,Heels,Roadster,29.4,49,40,4.1,33,Premium Heels by Roadster,heels.jpg
+483,Louis Philippe Jeans,Women,Jeans,Louis Philippe,35.1,39,10,4.1,86,Premium Jeans by Louis Philippe,jeans.jpg
+484,Biba Jeans,Men,Jeans,Biba,73.1,86,15,4.4,64,Premium Jeans by Biba,jeans.jpg
+485,Roadster Boots,Footwear,Boots,Roadster,68.25,91,25,4.4,70,Premium Boots by Roadster,boots.jpg
+486,Puma Backpack,Bags,Backpack,Puma,206.25,275,25,4.5,93,Premium Backpack by Puma,backpack.jpg
+487,Puma T-Shirt,Men,T-Shirt,Puma,80.0,100,20,4.5,49,Premium T-Shirt by Puma,t-shirt.jpg
+488,H&M Running Shoes,Footwear,Running Shoes,H&M,201.6,252,20,4.1,40,Premium Running Shoes by H&M,running_shoes.jpg
+489,Allen Solly Cap,Accessories,Cap,Allen Solly,179.9,257,30,4.1,46,Premium Cap by Allen Solly,cap.jpg
+490,Zara Boots,Footwear,Boots,Zara,52.5,70,25,3.9,65,Premium Boots by Zara,boots.jpg
+491,Zara Laptop Bag,Bags,Laptop Bag,Zara,95.4,159,40,3.9,43,Premium Laptop Bag by Zara,laptop_bag.jpg
+492,Roadster Running Shoes,Footwear,Running Shoes,Roadster,247.35,291,15,4.6,84,Premium Running Shoes by Roadster,running_shoes.jpg
+493,Adidas Backpack,Bags,Backpack,Adidas,176.4,196,10,4.6,29,Premium Backpack by Adidas,backpack.jpg
+494,Louis Philippe T-Shirt,Men,T-Shirt,Louis Philippe,105.3,117,10,3.8,86,Premium T-Shirt by Louis Philippe,t-shirt.jpg
+495,Zara T-Shirt,Men,T-Shirt,Zara,108.5,155,30,4.9,31,Premium T-Shirt by Zara,t-shirt.jpg
+496,Allen Solly Skirt,Women,Skirt,Allen Solly,215.9,254,15,4.5,10,Premium Skirt by Allen Solly,skirt.jpg
+497,Adidas Handbag,Bags,Handbag,Adidas,90.0,120,25,4.2,40,Premium Handbag by Adidas,handbag.jpg
+498,Biba Travel Bag,Bags,Travel Bag,Biba,59.4,99,40,4.0,13,Premium Travel Bag by Biba,travel_bag.jpg
+499,Louis Philippe Sneakers,Footwear,Sneakers,Louis Philippe,260.1,289,10,4.1,78,Premium Sneakers by Louis Philippe,sneakers.jpg
+500,Nike Heels,Footwear,Heels,Nike,113.9,134,15,4.9,12,Premium Heels by Nike,heels.jpg
