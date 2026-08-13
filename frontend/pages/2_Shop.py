@@ -93,9 +93,9 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # 4. Folder paths
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 
-# Assets and CSV paths
+# Assets are inside frontend, CSV is in root data folder
 prod_dir = ROOT / "frontend" / "assets" / "products"
 csv_path = ROOT / "data" / "products.csv"
 
